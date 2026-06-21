@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header><h1>Currency Converter</h1></header>
+    <main>
+        <div class="container">
+            <form>
+                <div class="amount">
+
+                    <p id="amountText">Enter Amount</p>
+                    <input class="inputAmount" value="1">
+
+                </div>
+
+                <div class="toAndFromContainer">
+
+                    <div class="from">
+
+                        <div class="fromToText"><p>From</p></div>
+                        <div class="selectContainer">
+                            <img src="https://flagsapi.com/FR/flat/64.png">
+                            <select name="from">
+                                
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-right-arrow-left" id="exchangeIcon"></i>
+
+                    <div class="to">
+
+                        <div class="fromToText"><p>To</p></div>
+                        <div class="selectContainer">
+                            <img src="https://flagsapi.com/IN/flat/64.png">
+                            <select name="to">
+                                
+                            </select>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="msg">
+                    1 EUR = 89.93449162 INR
+                </div>
+
+                <button>SHOW EXCHANGE RATE</button>
+            </form>
+        </div>
+    </main>
+    <script src="codes.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

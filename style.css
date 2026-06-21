@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    color: rgb(94, 244, 119);
+}
+
+.container {
+    background-color: rgb(94, 244, 119);
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 30vw;
+    box-shadow: 0 0 1.3rem rgb(129, 244, 149, 0.8);
+    padding-bottom: 3rem;
+}
+
+body {
+    background-color: #212121;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+}
+
+form select, button, input {
+    width: 100%;
+    border: none;
+}
+
+.amount {
+    color: #212121;
+}
+
+input {
+    height: 2rem;
+    padding-left: 0.5rem; 
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+    background-color: whitesmoke;
+}
+
+.toAndFromContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: #212121;
+}
+
+.selectContainer img {
+    max-width: 2rem;
+}
+
+.selectContainer select {
+    border-radius: 0.3rem;
+    max-width: 5rem;
+    margin-left: 1rem;
+    outline: none;
+    background-color: whitesmoke;
+}
+
+.selectContainer {
+    display: flex;
+    align-items: center;
+    max-height: 2rem;
+    background-color: whitesmoke;
+    padding: 1rem;
+    border-radius: 0.5rem;
+}
+
+.fromToText {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+#exchangeIcon {
+    margin-top: 1.5rem;
+}
+
+.msg {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #212121;
+    font-size: 1.75rem;
+}
+
+button {
+    font-size: 1rem;
+    height: 2rem;
+    background-color: whitesmoke;
+    color: #212121;
+    border-radius: 1rem;
+}
